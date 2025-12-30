@@ -1,5 +1,5 @@
 /**
- * 钱包管理�? * 管理玩家的货币系�? */
+ * 钱包管理�? * 管理玩家的货币系�? */
 
 import { _decorator, Component } from 'cc';
 import { CurrencyType, ECONOMY_CONFIG, GAME_EVENTS } from '../Data/GameConstants';
@@ -11,10 +11,10 @@ export class WalletManager extends Component {
     /** 单例实例 */
     private static _instance: WalletManager | null = null;
 
-    /** 小鱼干数�?*/
+    /** 小鱼干数�?*/
     private _fishDried: number = ECONOMY_CONFIG.INITIAL_FISH_DRIED;
 
-    /** 猫薄荷勋章数�?*/
+    /** 猫薄荷勋章数�?*/
     private _catnipMedals: number = 0;
 
     /** 单例获取 */
@@ -25,20 +25,20 @@ export class WalletManager extends Component {
     onLoad(): void {
         if (WalletManager._instance === null) {
             WalletManager._instance = this;
-            // 防止场景切换时销�?            game.addPersistRootNode(this.node);
+            // 防止场景切换时销�?            game.addPersistRootNode(this.node);
         } else {
             this.node.destroy();
         }
     }
-
+    /* 获取小鱼干数�?     */
     /**
-     * 获取小鱼干数�?     */
+     * 获取小鱼干数�?     */
     public getFishDried(): number {
         return this._fishDried;
     }
 
     /**
-     * 获取猫薄荷勋章数�?     */
+     * 获取猫薄荷勋章数�?     */
     public getCatnipMedals(): number {
         return this._catnipMedals;
     }
@@ -78,7 +78,7 @@ export class WalletManager extends Component {
         switch (type) {
             case CurrencyType.FISH_DRIED:
                 if (this._fishDried < amount) {
-                    console.warn('[WalletManager] 小鱼干不�?);
+                    console.warn('[WalletManager] 小鱼干不�?);
                     return false;
                 }
                 this._fishDried -= amount;
@@ -86,7 +86,7 @@ export class WalletManager extends Component {
                 break;
             case CurrencyType.CATNIP_MEDAL:
                 if (this._catnipMedals < amount) {
-                    console.warn('[WalletManager] 猫薄荷勋章不�?);
+                    console.warn('[WalletManager] 猫薄荷勋章不�?);
                     return false;
                 }
                 this._catnipMedals -= amount;
@@ -98,7 +98,7 @@ export class WalletManager extends Component {
     }
 
     /**
-     * 检查是否有足够的货�?     */
+     * 检查是否有足够的货�?     */
     public hasEnoughCurrency(type: CurrencyType, amount: number): boolean {
         switch (type) {
             case CurrencyType.FISH_DRIED:
@@ -110,7 +110,7 @@ export class WalletManager extends Component {
     }
 
     /**
-     * 发送货币变化事�?     */
+     * 发送货币变化事�?     */
     private emitCurrencyEvent(type: CurrencyType): void {
         this.node.emit(GAME_EVENTS.CURRENCY_CHANGED, {
             type: type,
