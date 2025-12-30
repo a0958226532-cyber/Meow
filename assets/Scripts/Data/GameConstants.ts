@@ -7,30 +7,30 @@ import { ShopLevel, ShelfType, ItemType } from './GameEnums';
 
 /** 货币类型 */
 export enum CurrencyType {
-    /** 小鱼�?- 基础货币 */
+    /** 小鱼�?- 基础货币 */
     FISH_DRIED = 'fish_dried',
-    /** 猫薄荷勋�?- 高级货币 */
+    /** 猫薄荷勋�?- 高级货币 */
     CATNIP_MEDAL = 'catnip_medal'
 }
 
 /** 店铺等级配置 */
 export const SHOP_LEVEL_CONFIG = {
     [ShopLevel.STREET_STALL]: {
-        name: '路边�?,
+        name: '路边�?,
         maxShelves: 2,
         unlockDesc: '初始等级',
         upgradeCost: 0,
         upgradeReputation: 0
     },
     [ShopLevel.SMALL_SHOP]: {
-        name: '小卖�?,
+        name: '小卖�?,
         maxShelves: 5,
-        unlockDesc: '解锁冰柜、小麦种�?,
+        unlockDesc: '解锁冰柜、小麦种�?,
         upgradeCost: 500,
         upgradeReputation: 0
     },
     [ShopLevel.CONVENIENCE_STORE]: {
-        name: '便利�?,
+        name: '便利�?,
         maxShelves: 10,
         unlockDesc: '解锁鱼塘、三明治食谱',
         upgradeCost: 2000,
@@ -44,8 +44,8 @@ export const SHOP_LEVEL_CONFIG = {
         upgradeReputation: 500
     }
 };
-
-/** 货架与物品兼容�?*/
+/** 货架与物品兼容�?*/
+/** 货架与物品兼容�?*/
 export const SHELF_COMPATIBILITY: Record<ShelfType, ItemType[]> = {
     [ShelfType.NORMAL]: [ItemType.GENERAL],
     [ShelfType.FRIDGE]: [ItemType.FRESH, ItemType.FISH],
@@ -55,11 +55,11 @@ export const SHELF_COMPATIBILITY: Record<ShelfType, ItemType[]> = {
 
 /** 顾客基础配置 */
 export const CUSTOMER_BASE_CONFIG = {
-    /** 基础耐心�?*/
+    /** 基础耐心�?*/
     BASE_PATIENCE: 100,
     /** 排队每秒消耗的耐心 */
     QUEUE_PATIENCE_DECAY: 2,
-    /** 寻找商品超时时间(�? */
+    /** 寻找商品超时时间(�? */
     SEARCH_TIMEOUT: 10,
     /** 移动速度 */
     MOVE_SPEED: 150
@@ -67,11 +67,11 @@ export const CUSTOMER_BASE_CONFIG = {
 
 /** 经济系统常量 */
 export const ECONOMY_CONFIG = {
-    /** 批发进货基础利润�?(20%) */
+    /** 批发进货基础利润�?(20%) */
     WHOLESALE_PROFIT_RATE: 0.2,
-    /** 自种基础利润�?(50%) */
+    /** 自种基础利润�?(50%) */
     FARMING_PROFIT_RATE: 0.5,
-    /** 烹饪价值加�?(成品的售价是原材料总和�?.5�? */
+    /** 烹饪价值加�?(成品的售价是原材料总和�?.5�? */
     COOKING_VALUE_MULTIPLIER: 1.5,
     /** 初始金币 */
     INITIAL_FISH_DRIED: 1000,
@@ -79,11 +79,11 @@ export const ECONOMY_CONFIG = {
     INITIAL_REPUTATION: 0
 };
 
-/** 季节性价格浮动系�?*/
+/** 季节性价格浮动系�?*/
 export const SEASONAL_PRICE_MODIFIER = {
-    // 冬天卖冰�?- 价格降低20%
+    // 冬天卖冰�?- 价格降低20%
     'winter-ice_cream': 0.8,
-    // 夏天卖西�?- 价格提高20%
+    // 夏天卖西�?- 价格提高20%
     'summer-watermelon': 1.2
 };
 
@@ -99,9 +99,9 @@ export const GRID_CONFIG = {
 
 /** 场景名称 */
 export const SCENE_NAMES = {
-    /** 主场�?- 店铺 */
+    /** 主场�?- 店铺 */
     SHOP: 'ShopScene',
-    /** 后院 - 田圃和鱼�?*/
+    /** 后院 - 田圃和鱼�?*/
     BACKYARD: 'BackyardScene'
 };
 
