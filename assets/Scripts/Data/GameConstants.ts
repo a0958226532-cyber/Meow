@@ -44,6 +44,7 @@ export const SHOP_LEVEL_CONFIG = {
         upgradeReputation: 500
     }
 };
+/** 店铺等级配置 */
 /** 货架与物品兼容�?*/
 /** 货架与物品兼容�?*/
 export const SHELF_COMPATIBILITY: Record<ShelfType, ItemType[]> = {
